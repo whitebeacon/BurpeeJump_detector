@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Build artifacts
+build/
+dist/
+
+# Executables and packaging artifacts
+*.exe
+*.pkg
+
+# Local environment
+.venv/
+venv/

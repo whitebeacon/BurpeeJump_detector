@@ -1,17 +1,38 @@
-# Python cache
+# Python, tests and local environments
 __pycache__/
 *.py[cod]
-*.pyo
 *.pyd
-
-# Build artifacts
-build/
-dist/
-
-# Executables and packaging artifacts
-*.exe
-*.pkg
-
-# Local environment
 .venv/
 venv/
+.pytest_cache/
+.coverage
+
+# Build outputs
+build/
+dist/
+*.exe
+*.pkg
+*.zip
+*.rar
+
+# Local settings and personal training data
+.env
+.env.*
+*.sqlite
+*.sqlite-*
+*.db
+settings.ini
+*.csv
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.m4v
+!/assets/burpee_demo.mp4
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

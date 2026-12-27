@@ -1,0 +1,1163 @@
+{
+  "schema_version": 1,
+  "generator": "build_dataset.py:synthetic_landmarks_v1 (fixed coordinates; no randomness)",
+  "synthetic": true,
+  "purpose": "确定性规则/FSM回归；不是MediaPipe视觉模型准确率测试",
+  "human_data": false,
+  "training_data": false,
+  "dataset_split": null,
+  "frame_width": 640,
+  "frame_height": 480,
+  "fps": 30.0,
+  "coordinates": {
+    "indices": "MediaPipe Pose: 0 nose; 11/12 shoulders; 15/16 wrists; 23/24 hips; 25/26 knees; 27/28 ankles",
+    "axes": "origin top-left; x right; y down; z=0",
+    "normalization": "used landmarks: x=(pixel_x+0.2)/640, y=(pixel_y+0.2)/480; visibility=1",
+    "unused_landmarks": "x=y=z=0, visibility=1; synthetic placeholders, not measured points",
+    "sequence_encoding": "Each segment repeats its 33-point pose template; null pose means no detected human. No image files are generated."
+  },
+  "poses": {
+    "wait": [
+      {
+        "x": 0.4846875,
+        "y": 0.12125000000000001,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.3909375,
+        "y": 0.20875000000000002,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5784374999999999,
+        "y": 0.20875000000000002,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.3909375,
+        "y": 0.52125,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5784374999999999,
+        "y": 0.52125,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.3909375,
+        "y": 0.4170833333333333,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5784374999999999,
+        "y": 0.4170833333333333,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.3909375,
+        "y": 0.6670833333333334,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5784374999999999,
+        "y": 0.6670833333333334,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.3909375,
+        "y": 0.8754166666666666,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5784374999999999,
+        "y": 0.8754166666666666,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      }
+    ],
+    "squat": [
+      {
+        "x": 0.4846875,
+        "y": 0.4045833333333333,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.3909375,
+        "y": 0.46291666666666664,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5784374999999999,
+        "y": 0.46291666666666664,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.3909375,
+        "y": 0.7608333333333334,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5784374999999999,
+        "y": 0.7608333333333334,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.3284375,
+        "y": 0.5879166666666666,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5159374999999999,
+        "y": 0.5879166666666666,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.4221875,
+        "y": 0.6983333333333334,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.6096874999999999,
+        "y": 0.6983333333333334,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.3753125,
+        "y": 0.8754166666666666,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5628124999999999,
+        "y": 0.8754166666666666,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      }
+    ],
+    "plank": [
+      {
+        "x": 0.4846875,
+        "y": 0.64625,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.3909375,
+        "y": 0.6983333333333334,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5784374999999999,
+        "y": 0.6983333333333334,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.3909375,
+        "y": 0.8025,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5784374999999999,
+        "y": 0.8025,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.4534375,
+        "y": 0.7025,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.6409374999999999,
+        "y": 0.7025,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5003124999999999,
+        "y": 0.7379166666666667,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.6878124999999999,
+        "y": 0.7379166666666667,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5471874999999999,
+        "y": 0.7920833333333334,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.7346874999999999,
+        "y": 0.7920833333333334,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      }
+    ],
+    "jump": [
+      {
+        "x": 0.4846875,
+        "y": 0.09625,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.3909375,
+        "y": 0.18375,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5784374999999999,
+        "y": 0.18375,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.3909375,
+        "y": 0.2629166666666667,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5784374999999999,
+        "y": 0.2629166666666667,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.3909375,
+        "y": 0.39625,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5784374999999999,
+        "y": 0.39625,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.3909375,
+        "y": 0.5733333333333334,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5784374999999999,
+        "y": 0.5733333333333334,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.3909375,
+        "y": 0.7795833333333333,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.5784374999999999,
+        "y": 0.7795833333333333,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "visibility": 1.0
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "complete_sequence",
+      "purpose": "完整下蹲→俯卧撑→恢复蹲姿→双帧跳跃",
+      "sequence": [
+        {
+          "pose": "wait",
+          "frames": 15
+        },
+        {
+          "pose": "squat",
+          "frames": 2
+        },
+        {
+          "pose": "plank",
+          "frames": 2
+        },
+        {
+          "pose": "squat",
+          "frames": 2
+        },
+        {
+          "pose": "jump",
+          "frames": 2
+        }
+      ],
+      "expected_count": 1,
+      "expected_final_state": 0,
+      "expected_error": false
+    },
+    {
+      "id": "jump_without_plank",
+      "purpose": "漏俯卧撑不得计数",
+      "sequence": [
+        {
+          "pose": "wait",
+          "frames": 15
+        },
+        {
+          "pose": "squat",
+          "frames": 2
+        },
+        {
+          "pose": "jump",
+          "frames": 4
+        }
+      ],
+      "expected_count": 0,
+      "expected_final_state": 1,
+      "expected_error": false
+    },
+    {
+      "id": "jump_only",
+      "purpose": "单独跳跃不得计数",
+      "sequence": [
+        {
+          "pose": "wait",
+          "frames": 15
+        },
+        {
+          "pose": "jump",
+          "frames": 4
+        }
+      ],
+      "expected_count": 0,
+      "expected_final_state": 0,
+      "expected_error": false
+    },
+    {
+      "id": "missing_interrupt_jump",
+      "purpose": "跳1帧→无人体1帧→跳1帧不满足连续稳定帧；保留FSM=3",
+      "sequence": [
+        {
+          "pose": "wait",
+          "frames": 15
+        },
+        {
+          "pose": "squat",
+          "frames": 2
+        },
+        {
+          "pose": "plank",
+          "frames": 2
+        },
+        {
+          "pose": "squat",
+          "frames": 2
+        },
+        {
+          "pose": "jump",
+          "frames": 1
+        },
+        {
+          "pose": null,
+          "frames": 1
+        },
+        {
+          "pose": "jump",
+          "frames": 1
+        }
+      ],
+      "expected_count": 0,
+      "expected_final_state": 3,
+      "expected_error": false
+    },
+    {
+      "id": "missing_then_recovered",
+      "purpose": "缺失后重新连续跳2帧可完成已有FSM",
+      "sequence": [
+        {
+          "pose": "wait",
+          "frames": 15
+        },
+        {
+          "pose": "squat",
+          "frames": 2
+        },
+        {
+          "pose": "plank",
+          "frames": 2
+        },
+        {
+          "pose": "squat",
+          "frames": 2
+        },
+        {
+          "pose": "jump",
+          "frames": 1
+        },
+        {
+          "pose": null,
+          "frames": 1
+        },
+        {
+          "pose": "jump",
+          "frames": 2
+        }
+      ],
+      "expected_count": 1,
+      "expected_final_state": 0,
+      "expected_error": false
+    },
+    {
+      "id": "single_frame_jump",
+      "purpose": "单帧跳跃不计数",
+      "sequence": [
+        {
+          "pose": "wait",
+          "frames": 15
+        },
+        {
+          "pose": "squat",
+          "frames": 2
+        },
+        {
+          "pose": "plank",
+          "frames": 2
+        },
+        {
+          "pose": "squat",
+          "frames": 2
+        },
+        {
+          "pose": "jump",
+          "frames": 1
+        }
+      ],
+      "expected_count": 0,
+      "expected_final_state": 3,
+      "expected_error": false
+    },
+    {
+      "id": "multiple_complete_sequences",
+      "purpose": "三次完整顺序，每次重新建立15帧基线",
+      "sequence": [
+        {
+          "pose": "wait",
+          "frames": 15
+        },
+        {
+          "pose": "squat",
+          "frames": 2
+        },
+        {
+          "pose": "plank",
+          "frames": 2
+        },
+        {
+          "pose": "squat",
+          "frames": 2
+        },
+        {
+          "pose": "jump",
+          "frames": 2
+        },
+        {
+          "pose": "wait",
+          "frames": 15
+        },
+        {
+          "pose": "squat",
+          "frames": 2
+        },
+        {
+          "pose": "plank",
+          "frames": 2
+        },
+        {
+          "pose": "squat",
+          "frames": 2
+        },
+        {
+          "pose": "jump",
+          "frames": 2
+        },
+        {
+          "pose": "wait",
+          "frames": 15
+        },
+        {
+          "pose": "squat",
+          "frames": 2
+        },
+        {
+          "pose": "plank",
+          "frames": 2
+        },
+        {
+          "pose": "squat",
+          "frames": 2
+        },
+        {
+          "pose": "jump",
+          "frames": 2
+        }
+      ],
+      "expected_count": 3,
+      "expected_final_state": 0,
+      "expected_error": false
+    },
+    {
+      "id": "sustained_jump",
+      "purpose": "完成后持续跳跃不得重复计数",
+      "sequence": [
+        {
+          "pose": "wait",
+          "frames": 15
+        },
+        {
+          "pose": "squat",
+          "frames": 2
+        },
+        {
+          "pose": "plank",
+          "frames": 2
+        },
+        {
+          "pose": "squat",
+          "frames": 2
+        },
+        {
+          "pose": "jump",
+          "frames": 2
+        },
+        {
+          "pose": "jump",
+          "frames": 20
+        }
+      ],
+      "expected_count": 1,
+      "expected_final_state": 0,
+      "expected_error": false
+    },
+    {
+      "id": "blank_input",
+      "purpose": "有效图像帧但没有人体结果，与空文件不同",
+      "sequence": [
+        {
+          "pose": null,
+          "frames": 8
+        }
+      ],
+      "expected_count": 0,
+      "expected_final_state": 0,
+      "expected_error": false
+    },
+    {
+      "id": "empty_stream",
+      "purpose": "读取不到第一帧必须报告错误而不是成功零计数",
+      "sequence": [],
+      "expected_count": 0,
+      "expected_final_state": 0,
+      "expected_error": true
+    },
+    {
+      "id": "missing_interrupt_squat",
+      "purpose": "缺帧也必须中断下蹲稳定帧",
+      "sequence": [
+        {
+          "pose": "wait",
+          "frames": 15
+        },
+        {
+          "pose": "squat",
+          "frames": 1
+        },
+        {
+          "pose": null,
+          "frames": 1
+        },
+        {
+          "pose": "squat",
+          "frames": 1
+        }
+      ],
+      "expected_count": 0,
+      "expected_final_state": 0,
+      "expected_error": false
+    },
+    {
+      "id": "out_of_order",
+      "purpose": "漏初始下蹲且乱序不计数",
+      "sequence": [
+        {
+          "pose": "wait",
+          "frames": 15
+        },
+        {
+          "pose": "plank",
+          "frames": 2
+        },
+        {
+          "pose": "jump",
+          "frames": 2
+        }
+      ],
+      "expected_count": 0,
+      "expected_final_state": 0,
+      "expected_error": false
+    }
+  ],
+  "expected_counts_note": "手工给定的规则预期，不是独立真人ground truth；不由被测算法计算生成。"
+}

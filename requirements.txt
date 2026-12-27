@@ -1,0 +1,9 @@
+# Windows x64 / CPython 3.11
+PyQt5==5.15.11
+mediapipe==0.10.21
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+protobuf==4.25.8
+# MediaPipe imports JAX; this release supports NumPy 1.x on Windows.
+jax==0.4.38
+bleak==3.0.2
